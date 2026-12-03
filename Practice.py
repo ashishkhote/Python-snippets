@@ -393,3 +393,26 @@
 
 
 
+# def palindrome():
+#     n = int(input("Enter an number : "))
+#     original = n
+#     rev = 0
+#     last_digit = 0
+
+#     while(n > 0):
+#         last_digit = n % 10
+#         rev = rev*10 + last_digit
+#         n = n // 10
+
+#     if original == rev :
+#         print("Palindrome")
+#     else :
+#         print("Non Palindrome")
+
+# palindrome()
+
+
+
+
+
+
